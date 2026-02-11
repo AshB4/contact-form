@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  background-color: #121212;
+  color: #f5f5f5;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Main card */
+.contact-container {
+  width: 100%;
+  max-width: 600px;
+  padding: 50px;
+  background-color: #1e1e1e;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+/* Title */
+.contact-container h2 {
+  margin-bottom: 35px;
+  font-size: 2rem;
+  color: #00C9A7;
+}
+
+/* Form layout */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Inputs */
+.form-control {
+  background-color: #2a2a2a;
+  border: 1px solid #333;
+  color: #f5f5f5;
+  padding: 16px;
+  font-size: 1rem;
+  border-radius: 8px;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #00C9A7;
+  box-shadow: 0 0 0 0.2rem rgba(0, 201, 167, 0.3);
+}
+
+/* Button */
+.btn-accent {
+  background-color: #00C9A7;
+  border: none;
+  color: #121212;
+  font-weight: 600;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-accent:hover {
+  background-color: #00a58a;
+}
